@@ -1,0 +1,8 @@
+
+
+Lorsqu'une fonction (ou une méthode) permet d'obtenir un résultat lambda relatif à un composant, nous pouvons
+la copier et la coller où nous souhaitons l'utiliser pour être en mesure de la modifier (la customiser). 
+
+It allows us to avoid loosing time. We don't need to create something that already exists.
+
+ 
